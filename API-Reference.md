@@ -6,3 +6,36 @@ These API docs define how the API will most likely work in the near future and *
 General
 ---
 † = Function returns a promise.
+
+
+Functions
+---
+* Client
+  * Instantiate Client
+  * Client Events
+* DB
+  * Use or Create DB
+  * Destroy DB
+* Collections
+  * Create Collection
+  * Destroy Collection
+  * Collection Events
+* Docs
+  * Create Doc
+  * Update Doc
+  * Destroy Doc
+  * Doc Events
+* Events
+  * Doc Events
+  * Collection Events
+  * DB Events
+  * Client Events
+* Users
+  * Create User
+  * Destroy User
+* Roles
+  * Add Role
+  * Remove Role
+* Policies
+  * Set DB Policy
+  * Set Collection Policy
