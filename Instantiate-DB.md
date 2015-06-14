@@ -1,0 +1,1 @@
+var db = new DeltaDB('mydb', 'example.com', 'username', 'password');
