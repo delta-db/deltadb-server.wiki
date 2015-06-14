@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-Client(host, username, password);
+Client(host, username, password)
 ```
 
 ### Examples
