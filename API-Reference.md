@@ -11,7 +11,7 @@ General
 Functions
 ---
 * Client
-  * Instantiate Client
+  * [[Instantiate Client|Instantiate Client]]
   * Client Events
 * DB
   * Use or Create DB
