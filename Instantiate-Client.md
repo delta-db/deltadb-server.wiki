@@ -1,10 +1,10 @@
-# Usage:
+### Usage
 
 ```js
 Client(host, username, password);
 ```
 
-# Examples:
+### Examples
 
 ```js
 var client = new Client('example.com', 'username', 'password');
