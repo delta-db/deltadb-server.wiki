@@ -1,6 +1,8 @@
 ### Usage
 
+```js
 db.on(event, callback)
+```
 
 ### Examples
 
