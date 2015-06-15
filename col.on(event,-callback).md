@@ -1,6 +1,8 @@
 ### Usage
 
+```js
 col.on(event, callback)
+```
 
 ### Examples
 
