@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-col(collectionname)
+db.col(collectionname)
 ```
 
 ### Example
