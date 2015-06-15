@@ -6,7 +6,8 @@ doc.on(event, callback)
 
 ```js
 var callback = function (attr, doc) {
-
+  // e.g. attr = { name: 'priority, value: 'high' }
+  // doc.id() is the UUID of the doc 
 };
 
 doc.on('attr:create', callback);
