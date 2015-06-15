@@ -1,6 +1,6 @@
 ### Usage
 
-doc.on(event, callback)
+client.on(event, callback)
 
 ### Examples
 
