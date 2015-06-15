@@ -1,6 +1,8 @@
 ### Usage
 
+```js
 client.on(event, callback)
+```
 
 ### Examples
 
