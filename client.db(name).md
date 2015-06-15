@@ -1,6 +1,8 @@
 ### Usage
 
+```js
 client.db(name)
+```
 
 ### Examples
 
