@@ -7,5 +7,5 @@ db.col(collectionname)
 ### Example
 
 ```js
-var col = db.col('mycollection')
+var col = db.col('mycollection');
 ```
