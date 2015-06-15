@@ -1,6 +1,8 @@
 ### Usage
 
+```js
 doc.on(event, callback)
+```
 
 ### Examples
 
