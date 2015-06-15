@@ -24,26 +24,11 @@ Functions
   * [[db.policy(policy)|db.policy(policy)]]
   * [[db.on(event, callback)|db.on(event, callback)]]
   * [[db.destroy()|db.destroy()]]
-* Collections
-  * Create Collection
-  * Destroy Collection
-  * Collection Events
-* Docs
-  * Create Doc
-  * Update Doc
-  * Destroy Doc
-  * Doc Events
-* Events
-  * Doc Events
-  * Collection Events
-  * DB Events
-  * Client Events
-* Users
-  * Create User
-  * Destroy User
-* Roles
-  * Add Role
-  * Remove Role
-* Policies
-  * Set DB Policy
-  * Set Collection Policy
+* Collection:
+  * [[col.doc(obj)||col.doc(obj)]]
+  * [[col.policy(policy)|col.policy(policy)]]
+  * [[col.on(event, callback)|col.on(event, callback)]]
+  * [[col.destroy()|col.destroy()]]
+
+* Doc:
+  * 
