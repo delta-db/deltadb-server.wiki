@@ -5,13 +5,9 @@ Note
 These API docs define how the API will most likely work in the near future and **NOT** how it currently works. Almost all of the core technology needed to implement these features has already been developed, but there are some small naming and structural differences. For actual details on how the DB currently works, take a look at the tests at test/e2e/index.js and test/spec/client/client.js. Please check back soon for more an up-to-date spec and proper examples and tutorials.
 
 
-General
----
-† = Function returns a promise.
-
-
 Functions
 ---
+† = Function returns a promise.
 * DeltaDB
   * [[DeltaDB.client(host, username, password)|DeltaDB.client(host, username, password)]]
   * [[DeltaDB.uuid()|DeltaDB.uuid()]]
@@ -19,8 +15,15 @@ Functions
   * [[client.db(name)|client.db(name)]]
   * [[client.on(event, callback)|client.on(event, callback)]]
 * DB
-  * Use or Create DB
-  * Destroy DB
+  * [[db.col(collectionname)|db.col(collectionname)]]
+  * [[db.createUser(uuid, username, password, status)|db.createUser(uuid, username, password, status)]]
+  * [[db.updateUser(uuid, username, password, status)|db.updateUser(uuid, username, password, status)]]
+  * [[db.destroyUser(uuid)|db.destroyUser(uuid)]]
+  * [[db.addRole(useruuid, rolename)|db.addRole(useruuid, rolename)]]
+  * [[db.removeRole(useruuid, rolename)|db.removeRole(useruuid, rolename)]]
+  * [[db.policy(policy)|db.policy(policy)]]
+  * [[db.on(event, callback)|db.on(event, callback)]]
+  * [[db.destroy()|db.destroy()]]
 * Collections
   * Create Collection
   * Destroy Collection
