@@ -24,6 +24,7 @@ var policy = {
     }
   }
 };
+
 db.policy(policy).then(function () {
   // policy set
 });
