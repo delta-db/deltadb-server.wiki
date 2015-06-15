@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-db.destroy(uuid)
+db.destroyUser(uuid)
 ```
 
 ### Example
