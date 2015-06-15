@@ -1,11 +1,11 @@
 ### Usage
 
 ```js
-DeltaDB.Client(host, username, password)
+DeltaDB.client(host, username, password)
 ```
 
 ### Examples
 
 ```js
-var client = new Client('example.com', 'username', 'password');
+var client = DeltaDB.client('example.com', 'username', 'password');
 ```
