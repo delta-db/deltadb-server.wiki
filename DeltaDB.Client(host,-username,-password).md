@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-Client(host, username, password)
+DeltaDB.Client(host, username, password)
 ```
 
 ### Examples
