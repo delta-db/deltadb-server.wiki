@@ -1,6 +1,14 @@
-### Events
+### Usage
+
+doc.on(event, callback)
+
+### Examples
 
 ```js
+var callback = function (attr, doc) {
+
+};
+
 doc.on('attr:create', callback);
 doc.on('attr:update', callback);
 doc.on('attr:destroy', callback);
