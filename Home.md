@@ -26,11 +26,11 @@ Functions
   * [[db.destroy() †|db.destroy()]]
 * Collection
   * [[col.doc(obj)|col.doc(obj)]]
-  * [[col.policy(policy)|col.policy(policy)]]
+  * [[col.policy(policy) †|col.policy(policy)]]
   * [[col.on(event, callback)|col.on(event, callback)]]
-  * [[col.destroy()|col.destroy()]]
+  * [[col.destroy() †|col.destroy()]]
 * Doc
   * [[doc.set(obj)|doc.set(obj)]]
-  * [[doc.save()|doc.save()]]
+  * [[doc.save() †|doc.save()]]
   * [[doc.on(event, callback)|doc.on(event, callback)]]
-  * [[doc.destroy()|doc.destroy()]]
+  * [[doc.destroy() †|doc.destroy()]]
