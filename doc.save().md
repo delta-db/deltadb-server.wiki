@@ -9,5 +9,5 @@ doc.save()
 ```js
 doc.save().then(function () {
   // doc saved
-);
+});
 ```
