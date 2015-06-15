@@ -12,9 +12,12 @@ General
 
 Functions
 ---
+* DeltaDB
+  * [[DeltaDB.client(host, username, password)|DeltaDB.client(host, username, password)]]
+  * [[DeltaDB.uuid()|DeltaDB.uuid()]]
 * Client
-  * [[Client(host, username, password)|Client(host, username, password)]]
-  * Client Events
+  * [[client.db(name)|client.db(name)]]
+  * [[client.on(event, callback)|client.on(event, callback)]]
 * DB
   * Use or Create DB
   * Destroy DB
