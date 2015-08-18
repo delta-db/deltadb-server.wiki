@@ -7,21 +7,30 @@ col.on(event, callback)
 ### Examples
 
 ```js
-var callback = function (attr, doc) {
+var attrCallback = function (attr, doc) {
   // e.g. attr = { name: 'priority, value: 'high' }
   // doc.id() is the UUID of the doc 
 };
 
-col.on('attr:create', callback);
-col.on('attr:update', callback);
-col.on('attr:destroy', callback);
-col.on('attr:record', callback);
-col.on('doc:create', callback);
-col.on('doc:update', callback);
-col.on('doc:destroy', callback);
-col.on('doc:record', callback);
-col.on('col:create', callback);
-col.on('col:update', callback);
-col.on('col:destroy', callback);
-col.on('col:record', callback);
+col.on('attr:create', attrCallback);
+col.on('attr:update', attrCallback);
+col.on('attr:destroy', attrCallback);
+col.on('attr:record', attrCallback);
+
+var docCallback = function (doc) {
+  // doc is the target document
+};
+
+col.on('doc:create', docCallback);
+col.on('doc:update', docCallback);
+col.on('doc:destroy', docCallback);
+col.on('doc:record', docCallback);
+
+var colCallback = function (col) {
+  // col is the target collection
+};
+
+col.on('col:update', colCallback);
+col.on('col:destroy', colCallback);
+col.on('col:record', colCallback);
 ```
