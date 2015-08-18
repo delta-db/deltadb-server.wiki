@@ -26,6 +26,7 @@ Functions
   * [[db.destroy() †|db.destroy()]]
 * Collection
   * [[col.doc(obj)|col.doc(obj)]]
+  * col.get(id)
   * [[col.policy(policy) †|col.policy(policy)]]
   * [[col.on(event, callback)|col.on(event, callback)]]
   * [[col.destroy() †|col.destroy()]]
