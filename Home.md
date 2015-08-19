@@ -39,3 +39,4 @@ Functions
   * [[doc.policy(policy) †|doc.policy(policy)]]
   * [[doc.get() |doc.get()]]
   * [[doc.id() |doc.id()]]
+  * [[doc.unset(attrName) |doc.unset(attrName)]]
