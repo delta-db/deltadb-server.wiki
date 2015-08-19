@@ -21,7 +21,7 @@ Functions
   * [[db.destroyUser(uuid) †|db.destroyUser(uuid)]]
   * [[db.addRole(useruuid, rolename) †|db.addRole(useruuid, rolename)]]
   * [[db.removeRole(useruuid, rolename) †|db.removeRole(useruuid, rolename)]]
-  * [[db.policy(policy) †|db.policy(policy)]]
+  * [[db.policy(colname, policy) †|db.policy(colname, policy)]]
   * [[db.on(event, callback)|db.on(event, callback)]]
   * [[db.destroy() †|db.destroy()]]
 * Collection
