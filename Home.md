@@ -27,10 +27,11 @@ Functions
 * Collection
   * [[col.doc(obj)|col.doc(obj)]]
   * [[col.get(id) †|col.get(id)]]
-  * col.all() † - NOTE: also mention use of .each() iterator
+  * [[col.all() †|col.all()]]
   * [[col.policy(policy) †|col.policy(policy)]]
   * [[col.on(event, callback)|col.on(event, callback)]]
   * [[col.destroy() †|col.destroy()]]
+  * [[col.find() †|col.find()]]
 * Doc
   * [[doc.set(obj)|doc.set(obj)]]
   * [[doc.save() †|doc.save()]]
