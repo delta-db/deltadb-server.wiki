@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-db.removeRole(useruuid, rolename)
+db.removeRole(userUUID, roleName)
 ```
 
 ### Example
