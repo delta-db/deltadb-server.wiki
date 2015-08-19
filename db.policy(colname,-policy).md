@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-db.policy(policy)
+db.policy(colName, policy)
 ```
 
 ### Example
@@ -25,7 +25,9 @@ var policy = {
   }
 };
 
-db.policy(policy).then(function () {
-  // policy set
+db.policy('mycol', policy).then(function (doc) {
+  doc.once('attr:record', function () {
+    // policy was recorded
+  });
 });
 ```
