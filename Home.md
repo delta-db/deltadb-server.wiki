@@ -19,15 +19,15 @@ Functions
   * [[db.createUser(uuid, username, password, status) †|db.createUser(uuid, username, password, status)]]
   * [[db.updateUser(uuid, username, password, status) †|db.updateUser(uuid, username, password, status)]]
   * [[db.destroyUser(uuid) †|db.destroyUser(uuid)]]
-  * [[db.addRole(useruuid, rolename) †|db.addRole(useruuid, rolename)]]
-  * [[db.removeRole(useruuid, rolename) †|db.removeRole(useruuid, rolename)]]
-  * [[db.policy(colname, policy) †|db.policy(colname, policy)]]
+  * [[db.addRole(userUUID, roleName) †|db.addRole(userUUID, roleName)]]
+  * [[db.removeRole(userUUID, roleName) †|db.removeRole(userUUID, roleName)]]
+  * [[db.policy(colName, policy) †|db.policy(colName, policy)]]
   * [[db.on(event, callback)|db.on(event, callback)]]
   * [[db.destroy() †|db.destroy()]]
 * Collection
   * [[col.doc(obj)|col.doc(obj)]]
-  * col.get(id)
-  * col.all() - NOTE: also mention use of .each() iterator
+  * [[col.get(id) †|col.get(id)]]
+  * col.all() † - NOTE: also mention use of .each() iterator
   * [[col.policy(policy) †|col.policy(policy)]]
   * [[col.on(event, callback)|col.on(event, callback)]]
   * [[col.destroy() †|col.destroy()]]
@@ -37,6 +37,6 @@ Functions
   * [[doc.on(event, callback)|doc.on(event, callback)]]
   * [[doc.destroy() †|doc.destroy()]]
   * [[doc.policy(policy) †|doc.policy(policy)]]
-  * [[doc.get() |doc.get()]]
-  * [[doc.id() |doc.id()]]
-  * [[doc.unset(attrName) |doc.unset(attrName)]]
+  * [[doc.get()|doc.get()]]
+  * [[doc.id()|doc.id()]]
+  * [[doc.unset(attrName)|doc.unset(attrName)]]
