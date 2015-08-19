@@ -31,7 +31,7 @@ Functions
   * [[col.policy(policy) †|col.policy(policy)]]
   * [[col.on(event, callback)|col.on(event, callback)]]
   * [[col.destroy() †|col.destroy()]]
-  * [[col.find() †|col.find()]]
+  * [[col.find(query) †|col.find(query)]]
 * Doc
   * [[doc.set(obj)|doc.set(obj)]]
   * [[doc.save() †|doc.save()]]
