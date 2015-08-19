@@ -36,5 +36,5 @@ Functions
   * [[doc.save() †|doc.save()]]
   * [[doc.on(event, callback)|doc.on(event, callback)]]
   * [[doc.destroy() †|doc.destroy()]]
-  * doc.policy() - TODO: mention that returns doc and can then wait for record for conf. Same note for other policy()
+  * [[doc.policy(policy) †|doc.policy(policy)]]
   * doc.id()
