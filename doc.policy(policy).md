@@ -27,7 +27,7 @@ var policy = {
 
 doc.policy(policy).then(function (theDoc) {
   // theDoc = doc
-  theDoc.on('attr:record', function () {
+  theDoc.once('attr:record', function () {
     // policy was recorded
   });
 });
