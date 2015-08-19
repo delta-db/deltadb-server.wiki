@@ -15,7 +15,7 @@ Functions
   * [[client.db(name)|client.db(name)]]
   * [[client.on(event, callback)|client.on(event, callback)]]
 * DB
-  * [[db.col(collectionname)|db.col(collectionname)]]
+  * [[db.col(collectionName)|db.col(collectionName)]]
   * [[db.createUser(uuid, username, password, status) †|db.createUser(uuid, username, password, status)]]
   * [[db.updateUser(uuid, username, password, status) †|db.updateUser(uuid, username, password, status)]]
   * [[db.destroyUser(uuid) †|db.destroyUser(uuid)]]
