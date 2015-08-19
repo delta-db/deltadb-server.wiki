@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-db.addRole(useruuid, rolename)
+db.addRole(userUUID, roleName)
 ```
 
 ### Example
