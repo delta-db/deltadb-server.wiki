@@ -17,7 +17,4 @@ col.all().then(function (docs) {
     // done iterating through all docs
   });
 });
-
-
-// doc now = { thing: 'play', priority: 'high', type: 'fun' }
 ```
