@@ -25,7 +25,9 @@ var policy = {
   }
 };
 
-col.policy(policy).then(function () {
-  // policy set
+col.policy(policy).then(function (doc) {
+  doc.once('attr:record', function () {
+    // policy was recorded
+  });
 });
 ```
