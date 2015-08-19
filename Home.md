@@ -9,13 +9,13 @@ Functions
 ---
 † = Function returns a promise.
 
-ε = DeltaDB, Collection & Doc [[extend EventEmitter|Extending-EventEmitter]].
+ε = [[Extends EventEmitter|Extending-EventEmitter]].
 
-* DeltaDB
+* DeltaDB [[ε|Extending-EventEmitter]]
   * [[DeltaDB(dbName, host, username, password)|DeltaDB(dbName, host, username, password)]]
-  * [[DeltaDB.on(event, callback) ε|DeltaDB.on(event, callback)]]
+  * [[DeltaDB.on(event, callback)|DeltaDB.on(event, callback)]]
   * [[DeltaDB.uuid()|DeltaDB.uuid()]]
-* DB
+* DB [[ε|Extending-EventEmitter]]
   * [[db.col(collectionName)|db.col(collectionName)]]
   * TODO: [[db.createUser(uuid, username, password, status) †|db.createUser(uuid, username, password, status)]]
   * TODO: [[db.updateUser(uuid, username, password, status) †|db.updateUser(uuid, username, password, status)]]
@@ -23,20 +23,20 @@ Functions
   * TODO: [[db.addRole(userUUID, roleName) †|db.addRole(userUUID, roleName)]]
   * TODO: [[db.removeRole(userUUID, roleName) †|db.removeRole(userUUID, roleName)]]
   * [[db.policy(colName, policy) †|db.policy(colName, policy)]]
-  * [[db.on(event, callback) ε|db.on(event, callback)]]
+  * [[db.on(event, callback)|db.on(event, callback)]]
   * TODO: [[db.destroy() †|db.destroy()]]
-* Collection
+* Collection [[ε|Extending-EventEmitter]]
   * [[col.doc(obj)|col.doc(obj)]]
   * [[col.get(id) †|col.get(id)]]
   * [[col.all() †|col.all()]]
   * [[col.policy(policy) †|col.policy(policy)]]
-  * [[col.on(event, callback) ε|col.on(event, callback)]]
+  * [[col.on(event, callback)|col.on(event, callback)]]
   * [[col.destroy() †|col.destroy()]]
   * [[col.find(query) †|col.find(query)]]
-* Doc
+* Doc [[ε|Extending-EventEmitter]]
   * [[doc.set(obj)|doc.set(obj)]]
   * [[doc.save() †|doc.save()]]
-  * [[doc.on(event, callback) ε|doc.on(event, callback)]]
+  * [[doc.on(event, callback)|doc.on(event, callback)]]
   * [[doc.destroy() †|doc.destroy()]]
   * [[doc.policy(policy) †|doc.policy(policy)]]
   * [[doc.get()|doc.get()]]
