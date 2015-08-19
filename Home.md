@@ -9,11 +9,9 @@ Functions
 ---
 † = Function returns a promise.
 * DeltaDB
-  * [[DeltaDB.client(host, username, password)|DeltaDB.client(host, username, password)]]
+  * [[DeltaDB.db(dbName, host, username, password)|DeltaDB.db(dbName, host, username, password)]]
+  * [[DeltaDB.on(event, callback)|DeltaDB.on(event, callback)]]
   * [[DeltaDB.uuid()|DeltaDB.uuid()]]
-* Client
-  * [[client.db(name)|client.db(name)]]
-  * [[client.on(event, callback)|client.on(event, callback)]]
 * DB
   * [[db.col(collectionName)|db.col(collectionName)]]
   * TODO: [[db.createUser(uuid, username, password, status) †|db.createUser(uuid, username, password, status)]]
