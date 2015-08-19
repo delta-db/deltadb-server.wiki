@@ -37,5 +37,5 @@ Functions
   * [[doc.on(event, callback)|doc.on(event, callback)]]
   * [[doc.destroy() †|doc.destroy()]]
   * [[doc.policy(policy) †|doc.policy(policy)]]
-  * doc.get()
-  * doc.id()
+  * [[doc.get() |doc.get()]]
+  * [[doc.id() |doc.id()]]
