@@ -9,7 +9,7 @@
   * [[DeltaDB.on(event, callback)|DeltaDB.on(event, callback)]]
   * [[DeltaDB.uuid()|DeltaDB.uuid()]]
 * DB [[ε|Extending-EventEmitter]]
-  * [[db.col(collectionName)|db.col(collectionName)]]
+  * [[db.col(collectionName) †|db.col(collectionName)]]
   * TODO: [[db.createUser(uuid, username, password, status) †|db.createUser(uuid, username, password, status)]]
   * TODO: [[db.updateUser(uuid, username, password, status) †|db.updateUser(uuid, username, password, status)]]
   * TODO: [[db.destroyUser(uuid) †|db.destroyUser(uuid)]]
