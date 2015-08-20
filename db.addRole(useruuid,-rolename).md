@@ -8,9 +8,12 @@ db.addRole(userUUID, roleName)
 
 ```js
 var uuid = DeltaDB.uuid();
+
 db.createUser(uuid, 'myuser', 'secret', 'enabled').then(function () {
   return db.addRole(uuid, 'myrole');
-}).then(function () {
-  // user added to role
+}).then(function (doc) {
+  doc.once('attr:record', function () {
+    // user addition to role recorded
+  });
 });
 ```
