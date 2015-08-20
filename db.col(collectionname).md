@@ -7,5 +7,7 @@ db.col(collectionName)
 ### Example
 
 ```js
-var col = db.col('mycollection');
+db.col('mycollection').then(function (col) {
+  // col is the new collection
+});
 ```
