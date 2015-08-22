@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-doc.set(obj)
+doc.set(data)
 ```
 
 ### Example
