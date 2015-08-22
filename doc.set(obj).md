@@ -10,6 +10,6 @@ doc.set(obj)
 doc.set({ thing: 'sing', priority: 'high' }).then(function () {
   return doc.set({ thing: 'play', type: 'fun' });
 }).then(function () {
-  // doc now = { thing: 'play', priority: 'high', type: 'fun' }
+  // doc data = { thing: 'play', priority: 'high', type: 'fun' }
 });
 ```
