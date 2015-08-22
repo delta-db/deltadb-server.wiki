@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-col.doc(obj)
+col.doc(data)
 ```
 
 ### Example
