@@ -7,7 +7,9 @@ doc.set(obj)
 ### Example
 
 ```js
-doc.set({ thing: 'sing', priority: 'high' });
-doc.set({ thing: 'play', type: 'fun' });
-// doc now = { thing: 'play', priority: 'high', type: 'fun' }
+doc.set({ thing: 'sing', priority: 'high' }).then(function () {
+  return doc.set({ thing: 'play', type: 'fun' });
+}).then(function () {
+  // doc now = { thing: 'play', priority: 'high', type: 'fun' }
+});
 ```
