@@ -17,7 +17,7 @@
   * [[db.removeRole(userUUID, roleName) †|db.removeRole(userUUID, roleName)]]
   * [[db.policy(colName, policy) †|db.policy(colName, policy)]]
   * [[db.on(event, callback)|db.on(event, callback)]]
-  * TODO: [[db.destroy() †|db.destroy()]]
+  * [[db.destroy() †|db.destroy()]]
 * Collection [[ε|Extending-EventEmitter]]
   * [[col.doc(data)|col.doc(data)]]
   * [[col.get(id) †|col.get(id)]]
