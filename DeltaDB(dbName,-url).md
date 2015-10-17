@@ -1,8 +1,9 @@
 ### Usage
 
 ```js
-DeltaDB(dbName, url)
+DeltaDB(dbName[, url])
 ```
+If url is omitted then the DB will be local-only and not sync with a remote DB.
 
 ### Examples
 
