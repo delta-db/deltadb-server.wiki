@@ -5,7 +5,7 @@
 ε = [[Extends EventEmitter|Extending-EventEmitter]].
 
 * DeltaDB [[ε|Extending-EventEmitter]]
-  * [[DeltaDB(dbName, host, username, password)|DeltaDB(dbName, host, username, password)]]
+  * [[DeltaDB(dbName, url)|DeltaDB(dbName, url)]]
   * [[DeltaDB.on(event, callback)|DeltaDB.on(event, callback)]]
   * [[DeltaDB.uuid()|DeltaDB.uuid()]]
 * DB [[ε|Extending-EventEmitter]]
