@@ -1,7 +1,7 @@
 ### Usage
 
 ```js
-doc.destroy()
+doc.destroy([name])
 ```
 
 ### Example
@@ -9,5 +9,9 @@ doc.destroy()
 ```js
 doc.destroy().then(function () {
   // doc destroyed
+});
+
+doc.destroy('priority').then(function () {
+  // priority attribute destroyed
 });
 ```
