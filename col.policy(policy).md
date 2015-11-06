@@ -11,7 +11,7 @@ var policy = {
   col: {
     create: 'arole',
     read: ['arole', 'brole'],
-    update: 'arole'
+    update: 'arole',
     destroy: 'arole'
   },
   
@@ -19,7 +19,7 @@ var policy = {
     thing: {
       create: 'arole',
       read: ['arole', 'brole'],
-      update: 'arole'
+      update: 'arole',
       destroy: 'arole'
     }
   }
