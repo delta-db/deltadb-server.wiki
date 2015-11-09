@@ -14,8 +14,6 @@ db.createUser(uuid, 'myuser', 'secret', 'enabled').then(function () {
 }).then(function () {
   return db.removeRole(uuid);
 }).then(function (doc) {
-  doc.once('attr:record', function () {
-    // user removal from role recorded
-  });
+  // user removed from role
 });
 ```
