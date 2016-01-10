@@ -17,6 +17,7 @@ Phase 1
 
 
 Phase 2:
+---
 - Basic note taking app
 - Tutorial on policies
 - [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
