@@ -167,7 +167,7 @@ Phase 5
   - bluebird adds 176k--can we use lie instead to make this smaller?
   - bcryptjs adds 600k
 - Create a repo with vagrant that benchmarks deltadb, pouchdb, delta-pouch, firebase & meteor
-
+- elasticsearch support
 
 NoSQL support
 ---
