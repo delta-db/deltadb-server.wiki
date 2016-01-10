@@ -16,7 +16,7 @@ Phase 1
 	- Changes? Need a way to save that user creation is in progress and make sure this is done before 
 
 
-Phase 2:
+Phase 2
 ---
 - Basic note taking app
 - Tutorial on policies
@@ -25,7 +25,7 @@ Phase 2:
 - Basic design for sharding and multi-zone replication: Start with just duplicating all data to all zones. Later, use traffic locations to determine which zones to copy to
 
 
-Phase 3:
+Phase 3
 ---
 - event for connect. Disconnect event already exists, but add info about both to wiki
 anything else and then force a reconnect? Have to imagine that the app could be completely offline when the user is created and docs are created and it doesn't go online until after quite some use.
@@ -54,7 +54,7 @@ anything else and then force a reconnect? Have to imagine that the app could be 
 - System DB: close socket when not needed or else we have 2 sockets per DB!
 
 
-Phase 4:
+Phase 4
 ---
 - docker container
 - add auto archiving to server
@@ -112,7 +112,7 @@ Phase 4:
 - Use transactions when creating initial SQL database so that if a connection to the server is lost then can retry without worrying about missing tables? Or, could do a remove SQL db if installation not finished
 
 
-Phase 5:
+Phase 5
 ---
 - make checking for local changes more efficient? Currently, need to loop through all docs, even those that have not changed and this could be very inefficient when there are a lot of docs. Could make the collection keep track of doc ids that have changed and only check these docs.
 - does ring of servers provide enough syncing speed, e.g. A->B->C->A or need a star, star of rings or star of stars? Or variation of star where two servers are in middle, e.g. A<->M1, B<->M1, C<->M1, A<->M2, B<->M2, C<->M2
