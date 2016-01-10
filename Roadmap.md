@@ -1,4 +1,4 @@
-Next 1
+Now
 ---
 - ability for DB to sync from system layer so that all DBs are synced between 2 servers
 - event for connect. Disconnect event already exists, but add info about both to wiki
@@ -33,7 +33,7 @@ Next 1
 - System DB: Enhance so all system deltas must be recorded before db continues sending? Or would this cause problems with some use cases?
 - System DB: close socket when not needed or else we have 2 sockets per DB!
 
-Next 2
+Later
 ---
 - docker container
 - add auto archiving to server
@@ -91,7 +91,7 @@ Next 2
 - Use transactions when creating initial SQL database so that if a connection to the server is lost then can retry without worrying about missing tables? Or, could do a remove SQL db if installation not finished
 
 
-Future?
+Much Later
 ---
 - make checking for local changes more efficient? Currently, need to loop through all docs, even those that have not changed and this could be very inefficient when there are a lot of docs. Could make the collection keep track of doc ids that have changed and only check these docs.
 - does ring of servers provide enough syncing speed, e.g. A->B->C->A or need a star, star of rings or star of stars? Or variation of star where two servers are in middle, e.g. A<->M1, B<->M1, C<->M1, A<->M2, B<->M2, C<->M2
