@@ -18,10 +18,10 @@ Phase 1
 
 Phase 2
 ---
-- Basic note taking app
-- Tutorial on policies
 - [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
+- Basic note taking app
 - Auto archiving
+- Tutorial on policies
 - Basic design for sharding and multi-zone replication: Start with just duplicating all data to all zones. Later, use traffic locations to determine which zones to copy to
 
 
