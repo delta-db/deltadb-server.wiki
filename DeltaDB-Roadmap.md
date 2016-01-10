@@ -1,13 +1,33 @@
-Now
+Phase 1
 ---
-- ability for DB to sync from system layer so that all DBs are synced between 2 servers
-- event for connect. Disconnect event already exists, but add info about both to wiki
+- Change passwords to use byte array so that API doesn’t need to change later
+- Server-to-server syncing, including quorum config
+- DeltaDB Admin:
+  - App for browsing/editing DB data
+  - “Offline windows” for using DeltaDB with large data sets
+  - Read/edit policies
+  - Use Ionic
+- Ability to create instance of DB at mydb.deltadb.io
 - How to best handle timing of initial connection? (needs to be streamlined and handled behind the scenes)
 	- User registers with account
 	- Creates docs
 	- Initial connection creates user and then a new connection is made that authenticates with the new user?
 	- Then the docs are synced?
-	- Changes? Need a way to save that user creation is in progress and make sure this is done before anything else and then force a reconnect? Have to imagine that the app could be completely offline when the user is created and docs are created and it doesn't go online until after quite some use.
+	- Changes? Need a way to save that user creation is in progress and make sure this is done before 
+
+
+Phase 2:
+- Basic note taking app
+- Tutorial on policies
+- [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
+- Auto archiving
+- Basic design for sharding and multi-zone replication: Start with just duplicating all data to all zones. Later, use traffic locations to determine which zones to copy to
+
+
+Phase 3:
+---
+- event for connect. Disconnect event already exists, but add info about both to wiki
+anything else and then force a reconnect? Have to imagine that the app could be completely offline when the user is created and docs are created and it doesn't go online until after quite some use.
 - impl deltadb-ng
 - Tutorials:
 	- How to set up a DB cluster (note about if have only 1 server then need to set quorum config)
@@ -18,7 +38,6 @@ Now
 	- How to report errors, e.g. ForbiddenErrors, to client? What other errors can we expect? If the underlying DB is unavailable then a retry will solve the problem.
 	- 1: Don't do any reporting and expect client to retry and if permanent error (is there such a thing?) then expect client to know why
 	- 2: Store error deltas, like recordings with name and value, but also with an error code
-- Admin UI, e.g. "Delta Admin"
 - mysql & mariadb adapters (benchmark for fastest to see which one should be recommended by deltadb)
 	- use Sequelize to abstract all adapters?
 - Doc for example use cases:
@@ -33,7 +52,8 @@ Now
 - System DB: Enhance so all system deltas must be recorded before db continues sending? Or would this cause problems with some use cases?
 - System DB: close socket when not needed or else we have 2 sockets per DB!
 
-Later
+
+Phase 4:
 ---
 - docker container
 - add auto archiving to server
@@ -91,7 +111,7 @@ Later
 - Use transactions when creating initial SQL database so that if a connection to the server is lost then can retry without worrying about missing tables? Or, could do a remove SQL db if installation not finished
 
 
-Much Later
+Phase 5:
 ---
 - make checking for local changes more efficient? Currently, need to loop through all docs, even those that have not changed and this could be very inefficient when there are a lot of docs. Could make the collection keep track of doc ids that have changed and only check these docs.
 - does ring of servers provide enough syncing speed, e.g. A->B->C->A or need a star, star of rings or star of stars? Or variation of star where two servers are in middle, e.g. A<->M1, B<->M1, C<->M1, A<->M2, B<->M2, C<->M2
