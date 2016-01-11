@@ -169,6 +169,13 @@ Phase 5
 - Create a repo with vagrant that benchmarks deltadb, pouchdb, delta-pouch, firebase & meteor
 - elasticsearch support
 
+Investigate
+---
+- Use web workers to async read data in a background process? Is this needed or does the UI continue to be responsive even when syncing a lot of data?
+- Use redux js and allow for something like db.setReduxStore(store) to implement a state system that is more sophisticated than the current one built with EventEmitters?
+- Support for GraphQL?
+
+
 NoSQL support
 ---
 - CouchDB
