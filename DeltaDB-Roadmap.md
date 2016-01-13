@@ -1,6 +1,7 @@
 Phase 1
 ---
 - Change passwords to use byte array so that API doesn’t need to change later
+- [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
 - Server-to-server syncing, including quorum config
 - DeltaDB Admin:
   - App for browsing/editing DB data
@@ -18,7 +19,6 @@ Phase 1
 
 Phase 2
 ---
-- [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
 - Basic note taking app
 - Auto archiving
 - Tutorial on policies
