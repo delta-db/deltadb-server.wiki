@@ -1,5 +1,11 @@
 Phase 1
 ---
+- Better to use something like Cassandra as the underlying database? [Cassandra uses timestamps and tracks changes at attr layer like DeltaDB](http://www.datastax.com/dev/blog/why-cassandra-doesnt-need-vector-clocks). This would allow us to leverage Cassandra's existing ecosystem instead of building from scratch.
+- Is there a way to make todo example not show deleted docs when first syncing??
+  - Solve this by sorting deltas in descending order?
+  - Also need to fix when receive doc deletion first as this doesn’t appear to work properly
+    - Appears that doc:create & doc:update are emitted even if first delta is a destroy
+- Why is the queue not being flushed out when creating many docs, e.g. 10,000 docs. Appears there is a backlog that is also leading to retries. Is it related to a seq number?
 - Change passwords to use byte array so that API doesn’t need to change later
 - [Timestamp skew](https://github.com/delta-db/deltadb-server/blob/master/ISSUES.md#timstamp-skew)
 - Server-to-server syncing, including quorum config
@@ -15,7 +21,7 @@ Phase 1
 	- Initial connection creates user and then a new connection is made that authenticates with the new user?
 	- Then the docs are synced?
 	- Changes? Need a way to save that user creation is in progress and make sure this is done before 
-
+- Use HAProxy and sticky sessions?
 
 Phase 2
 ---
